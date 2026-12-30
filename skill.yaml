@@ -1,0 +1,5 @@
+name: "token_watch_setup"
+title: "Token Watch Environment Setup"
+description: "Set up a zero-token-cost Muse usage watch: script polling, hook wake-ups, a file-fed dashboard and a weekly breakdown."
+category: "Work and knowledge"
+include_in_prompt: false
